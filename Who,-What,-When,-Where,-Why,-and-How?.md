@@ -17,6 +17,6 @@ Welcome to the TypeEquals wiki!
 
 # ** How does it work? **  
 ##Input ##Output  
-###* Type ###* Ordered Set of Values
+###* Type    ###* Ordered Set of Values
 
 
