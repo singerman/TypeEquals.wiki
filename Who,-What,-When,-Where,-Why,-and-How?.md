@@ -1,7 +1,7 @@
 Welcome to the TypeEquals wiki!
 
 # ** Who is it for? ** 
-### * Any person who is interested in visualizing (seemingly) random data. 
+### Any person who is interested in visualizing (seemingly) random data. 
 
 # ** What is it for? **  
 ### Experimentation, and pattern making.
