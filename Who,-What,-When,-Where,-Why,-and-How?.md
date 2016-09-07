@@ -16,7 +16,7 @@ Welcome to the TypeEquals wiki!
 ### As a personal item for tangible purposes at home, work, or school.
 
 # ** How does it work? **  
-##Input ##Output  
-###* Type    ###* Ordered Set of Values
+##Input   Output  
+###* Type       * Ordered Set of Values
 
 
