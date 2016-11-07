@@ -11,7 +11,7 @@
 
 ![First Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/PART95147855747770595IMAG0750.jpg)
 
-> After clearing extra support grooves from the finished print job, the four pieces are presented.
+> The vertical stripes are extra support grooves from the finished print job. 
 These four pieces were early prototypes to enable a physical idea to come to life!
 
 
