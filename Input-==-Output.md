@@ -11,4 +11,4 @@
 
 ![Schematic 1](https://github.com/singerman/TypeEquals/blob/master/Three%2520Pictures/Schematic1.png)
 
-![Schematic 2](https://github.com/singerman/TypeEquals/blob/master/Screen%20Shot%202016-10-31%20at%205.48.22%20PM.png)
+![Schematic 2](https://github.com/singerman/TypeEquals/blob/master/Three%2520Pictures/Schematic2.png)
