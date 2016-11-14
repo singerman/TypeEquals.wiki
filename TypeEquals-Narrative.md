@@ -22,6 +22,9 @@ These four pieces were early prototypes to enable a physical idea to come to lif
 
 > In the next iteration of my original concept, I decided to think more about the practicality of the physical form as an object that would be represented in the space that it would reside. The vertical form of this iteration is meant to provide support and be visually similar to that of a flower stalk.
 
+![Second Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/23E8DE1E-A661-4295-9254-18DDEB9CEDCC.JPG)
+
+> In this close up shot, the smooth curves and symmetry of the object can be clearly seen. The 3-D printer managed to create a very smooth surface area. In future iteration work, it will be necessary to utilize this design feature to create a visual and sensory appealing piece of work. 
   
 
 
