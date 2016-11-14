@@ -18,5 +18,11 @@ These four pieces were early prototypes to enable a physical idea to come to lif
 
 > In the first iteration of my original concept, I modeled a form that would take on the shape of an outdoor planter for a flower. 
 
+![Second Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/BB66D25B-EAEB-4071-B31E-E5F953EDCF82.JPG)
+
+> In the next iteration of my original concept, I decided to think more about the practicality of the physical form as an object that would be represented in the space that it would reside. The vertical form of this iteration is meant to provide support and be visually similar to that of a flower stalk.
+
+  
+
 
 
