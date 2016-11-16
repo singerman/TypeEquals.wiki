@@ -13,10 +13,9 @@
 
 ![Schematic 2](https://github.com/singerman/TypeEquals/blob/master/Three%2520Pictures/Schematic2.png)
 
-# <em> 
-/* Code Plan Set-Up for TypeEquals 
- *  Wes Oler
- */
+##  /* Code Plan Set-Up for TypeEquals 
+## *  Wes Oler
+## */
 Library Header Files:
 --processing.serial.*
 
@@ -27,6 +26,7 @@ Input:
 // read Photocell sensor
 // read Air Humidity and Temperature sensor
 }
+
 void loop() {
   
 Processing:
