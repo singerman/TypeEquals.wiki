@@ -7,22 +7,22 @@
 *long Airtemp = analogRead(2); //read third analog (Air Temperature)
 
      void setup() { 
-  Serial.begin(9600); // initialize the serial communication:
-}
+     Serial.begin(9600); // initialize the serial communication:
+     }
 
      void loop() {
-  UVsensor = analogRead(0); //read first analog (UV sensor)
-  Photocell = analogRead(1); //read second analog (Photocell)
-  Airtemp = analogRead(2); //read third analog (Air Temperature)
+     UVsensor = analogRead(0); //read first analog (UV sensor)
+     Photocell = analogRead(1); //read second analog (Photocell)
+     Airtemp = analogRead(2); //read third analog (Air Temperature)
 
-  Serial.print(analogRead(UVsensor), DEC); //first analog (UV sensor)
-  Serial.print(",");
-  Serial.print(analogRead(Photocell), DEC); //second analog (Photocell)
-  Serial.print(",");
-  Serial.print(analogRead(Airtemp), DEC); //third analog (Air Temperature)
-  Serial.println();
-  delay(1000);
-}
+     Serial.print(analogRead(UVsensor), DEC); //first analog (UV sensor)
+     Serial.print(",");
+     Serial.print(analogRead(Photocell), DEC); //second analog (Photocell)
+     Serial.print(",");
+     Serial.print(analogRead(Airtemp), DEC); //third analog (Air Temperature)
+     Serial.println();
+     delay(1000);
+     }
 
 // https://www.processing.org/tutorials/data/ //
 
