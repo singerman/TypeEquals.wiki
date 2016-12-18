@@ -24,7 +24,7 @@ void loop() {
   delay(1000);
 }
 
-// https://www.processing.org/tutorials/data/
-// http://meettechniek.info/embedded/arduino-analog.html 
-// http://wiring.org.co/learning/basics/sendingmultipledata.html 
+// https://www.processing.org/tutorials/data/ //
+// http://meettechniek.info/embedded/arduino-analog.html //
+// http://wiring.org.co/learning/basics/sendingmultipledata.html //
 
