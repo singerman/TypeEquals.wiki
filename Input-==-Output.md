@@ -14,7 +14,7 @@
 ![Schematic 2](https://github.com/singerman/TypeEquals/blob/master/Three%2520Pictures/Schematic2.png)
 
 ##  /* Code Plan Set-Up for TypeEquals 
-## *  Wes Oler
+## *  Wes O
 ## */
 Library Header Files:
 --processing.serial.*
