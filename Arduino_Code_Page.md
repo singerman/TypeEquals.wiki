@@ -3,7 +3,9 @@
 >// Wes O TypeEquals Arduino code-plan 11/28/16
 
 *long UVsensor = analogRead(0); //read first analog (UV sensor)
+
 *long Photocell = analogRead(1); //read second analog (Photocell)
+
 *long Airtemp = analogRead(2); //read third analog (Air Temperature)
 
      void setup() { 
