@@ -26,6 +26,12 @@ These four pieces were early prototypes to enable a physical idea to come to lif
 ![Second Print](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/2_Close_shot.JPG)
 
 > In this close up shot, the smooth curves and symmetry of the object are clearly seen. The 3-D printer managed to create a very smooth surface area. In future iteration work, it will be necessary to utilize this design feature to create a visual and sensory appealing piece of work. 
+
+![Third Print](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/3_Full_shot_pieces.JPG)
+
+> In the third iteration, I focused on providing additional support to the base of the object. I fabricated two additional rings to surround the flower stalk. These forms will also provide room for the Arduino microcomputer, wiring, and prototype board.
+
+
   
 
 
