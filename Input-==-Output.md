@@ -9,12 +9,11 @@
 1. ## Input << <em>Ultraviolet Energy 
 ### Output >> *Environmental data flow* 
 
-![Schematic 1](https://github.com/singerman/TypeEquals/blob/master/Three%2520Pictures/Schematic1.png)
+![Schematic 1](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/Schematic1.png)
 
 ![Schematic 2](https://github.com/singerman/TypeEquals/blob/master/Three%2520Pictures/Schematic2.png)
 
 ##  /* Code Plan Set-Up for TypeEquals 
-## *  Wes O
 ## */
 Library Header Files:
 --processing.serial.*
