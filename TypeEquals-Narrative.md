@@ -9,7 +9,7 @@
 
 > At this view, the vertical view of the 3-D Printer does not show the exact level of detail at the base layers, but the vantage is interesting!
 
-//![First Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/PART95147855747770595IMAG0750.jpg)
+![First Print](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/1_Full_shot_pieces.jpg)
 
 > The vertical stripes are extra support grooves from the finished print job. 
 These four pieces were early prototypes to enable a physical idea to come to life!
