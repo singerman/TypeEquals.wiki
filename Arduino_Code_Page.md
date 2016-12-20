@@ -1,4 +1,4 @@
-# Arduino Code Blocks 12/17/16
+# Arduino Code Blocks 
 
 >// Wes O TypeEquals Arduino code-plan 11/28/16 
 
@@ -26,12 +26,13 @@
      delay(1000);
      }
 
+# Processing Code Blocks 
+
 // https://www.processing.org/tutorials/data/ //
 
 // http://meettechniek.info/embedded/arduino-analog.html //
 
 // http://wiring.org.co/learning/basics/sendingmultipledata.html //
-
 
      import processing.serial.*;
      Serial myPort;
