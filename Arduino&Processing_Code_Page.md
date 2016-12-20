@@ -1,6 +1,6 @@
 # Arduino Code Blocks 
 
->//Wes O TypeEquals Arduino code
+>//TypeEquals Arduino code
 
 *long UVsensor = analogRead(0); //read first analog (UV sensor)
 
