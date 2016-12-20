@@ -35,6 +35,10 @@ These four pieces were early prototypes to enable a physical idea to come to lif
 
 > Now the concept of TypeEquals has fit together: the second iteration of the flower stalk paired with the support rings is now combined to create a larger 3D object. At first glance, what do you see? A bee hive, perhaps? Or, a flower surrounded by rings of support?
 
+![Circuit Breadboard](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/Circuit_breadboard.JPG)
+
+> The breadboard in this picture is the functional prototype of the circuit in action. This circuit contains four analog components: (1) Solar Irradiance sensor, (1) Temperature sensor, (1) Photocell resistor, and (1) Potentiometer.
+
   
 
 
