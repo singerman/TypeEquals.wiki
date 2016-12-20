@@ -19,9 +19,9 @@ These four pieces were early prototypes to enable a physical idea to come to lif
 > In the first iteration of my original concept, I modeled a form that would take on the shape of a flower. 
 
 ### 3-D Print <em> *2nd Iteration* <em>
-//![Second Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/BB66D25B-EAEB-4071-B31E-E5F953EDCF82.JPG)
+![Second Print](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/2_Med_shot.JPG)
 
-> In the next iteration of my original concept, I decided to think more about the practicality of the physical form as an object that would be represented in the space that it would reside. The vertical form of this iteration is meant to provide support and be visually similar to that of a flower stalk.
+> In the second iteration of my original concept, I decided to think more about the practicality of the physical form as an object that is represented in the space that it would reside. The vertical form of this iteration is meant to provide support and be visually similar to that of a flower stalk.
 
 //![Second Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/23E8DE1E-A661-4295-9254-18DDEB9CEDCC.JPG)
 
