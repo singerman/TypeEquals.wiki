@@ -5,7 +5,7 @@
 
 > The 3-D Printer was hard at work. The Extruder had to be repositioned throughout the printing cycle.(6 hours!)
 
-//![First Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/PART_1478557675212_IMAG0745.jpg)
+![First Print](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/1_3D_Med_shot.jpg)
 
 > At this view, the vertical view of the 3-D Printer does not show the exact level of detail at the base layers, but the vantage is interesting!
 
