@@ -11,7 +11,7 @@
 
 ![Schematic 1](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/Schematic1.png)
 
-![Schematic 2](https://github.com/singerman/TypeEquals/blob/master/Three%2520Pictures/Schematic2.png)
+![Schematic 2](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/Schematic2.png)
 
 ##  /* Code Plan Set-Up for TypeEquals 
 ## */
