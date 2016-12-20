@@ -31,6 +31,9 @@ These four pieces were early prototypes to enable a physical idea to come to lif
 
 > In the third iteration, I focused on providing additional support to the base of the object. I fabricated two additional rings to surround the flower stalk. These forms will also provide room for the Arduino microcomputer, wiring, and prototype board.
 
+![Third Print](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/3_Full_shot.JPG)
+
+> Now the concept of TypeEquals has fit together: the second iteration of the flower stalk paired with the support rings is now combined to create a larger 3D object. At first glance, what do you see? A bee hive, perhaps? Or, a flower surrounded by rings of support?
 
   
 
