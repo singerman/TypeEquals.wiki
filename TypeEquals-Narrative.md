@@ -14,7 +14,7 @@
 > The vertical stripes are extra support grooves from the finished print job. 
 These four pieces were early prototypes to enable a physical idea to come to life!
 
-//![First Print](https://github.com/singerman/TypeEquals/blob/master/Three%20Pictures/5CB45E8F-526A-4D03-8E7E-A296554EB603.JPG)
+![First Print](https://github.com/singerman/TypeEquals/blob/master/Narrative-Folder/1_Full_shot.JPG)
 
 > In the first iteration of my original concept, I modeled a form that would take on the shape of a flower. 
 
